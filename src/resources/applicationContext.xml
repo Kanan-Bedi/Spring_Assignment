@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="book" class="com.example.library.Book">
+        <property name="title" value="Spring in Action"/>
+        <property name="author" value="Craig Walls"/>
+    </bean>
+
+    <bean id="member" class="com.example.library.LibraryMember">
+        <property name="memberId" value="101"/>
+        <property name="name" value="Kanan Bedi"/>
+    </bean>
+
+    <bean id="library" class="com.example.library.Library">
+        <property name="book" ref="book"/>
+        <property name="member" ref="member"/>
+    </bean>
+
+</beans>
